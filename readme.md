@@ -1,3 +1,5 @@
+> **This project is no longer maintained.** This repository is archived and read-only. Its successor is [Proton](https://github.com/foundation/proton).
+
 # Panini
 
 [![Build Status](https://travis-ci.org/foundation/panini.svg?branch=master)](https://travis-ci.org/foundation/panini) [![npm version](https://badge.fury.io/js/panini.svg)](https://badge.fury.io/js/panini) [![Dependency Status](https://david-dm.org/foundation/panini.svg)](https://david-dm.org/foundation/panini)
